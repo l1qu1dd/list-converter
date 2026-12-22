@@ -4,7 +4,7 @@
 
 | Сборка | Скачать | Что понадобится |
 | --- | --- | --- |
-| Windows 10 и 11 (x64) | **[Скачать ZIP · v0.1.0-beta.3](https://github.com/l1qu1dd/list-converter/releases/download/v0.1.0-beta.3/list-windows-x64-v0.1.0-beta.3.zip)** · около 1 ГБ | Microsoft Edge или Google Chrome. Движки уже в ZIP. |
+| Windows 10 и 11 (x64) | **[Скачать ZIP · v3.1](https://github.com/l1qu1dd/list-converter/releases/download/v3.1/list-windows-x64-v3.1.zip)** · 1,27 ГБ | Microsoft Edge или Google Chrome. Движки уже в ZIP. |
 | macOS | **[Тестовая сборка](https://github.com/l1qu1dd/list-converter/releases/tag/v0.1.0-macos-preview.3)** | Homebrew. Проверено на одном Mac. |
 
 [Все выпуски и контрольные суммы](https://github.com/l1qu1dd/list-converter/releases)
@@ -28,7 +28,7 @@
 1. Скачайте ZIP по ссылке выше. Нажмите **«Извлечь всё»** и откройте распакованную папку `pdf-workshop`.
 2. Запустите **`Запустить.cmd`**. Откроется отдельное окно «Листа». Закрытие этого окна или чёрного окна запуска завершает работу приложения.
 
-Node.js, FFmpeg и LM Studio отдельно устанавливать не нужно. Чтобы обновиться, закройте «Лист» и распакуйте свежий ZIP в новую папку.
+Node.js, FFmpeg и LM Studio отдельно устанавливать не нужно. Для перехода с бета-версии распакуйте полный ZIP в новую папку. В v3.1 откройте «Обновления» в верхней панели. Для небольших изменений Лист скачает только пакет приложения. Автопроверку на GitHub можно отключить в том же окне.
 
 ### macOS
 
